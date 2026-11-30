@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4e6ec">
+<meta name="description" content="Diciembre también es para nosotras: 31 pequeños regalos de bienestar de Meno Sin Drama.">
+<title>Diciembre también es para nosotras | Meno Sin Drama</title>
+<style>
+:root{--rose:#e8c7d4;--rose2:#c17b96;--lav:#ddd2ec;--cream:#fbf5ec;--ink:#653d55;--gold:#c6a66a}
+*{box-sizing:border-box} body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at top,#fff9fb 0,#f4e6ec 48%,#ead9e3 100%);min-height:100vh}
+main{max-width:980px;margin:auto;padding:22px 16px 44px}
+.hero{position:relative;overflow:hidden;border:1px solid #ead5df;border-radius:28px;padding:34px 22px 26px;text-align:center;background:linear-gradient(135deg,#fff9f4,#f5e3eb 55%,#e9e0f2);box-shadow:0 12px 35px #79546a18}
+.brand{font-family:Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:#986b82;font-weight:bold}
+h1{font-size:clamp(34px,7vw,62px);line-height:.98;margin:15px auto 12px;max-width:750px;color:#9a526f;font-weight:normal}
+.subtitle{font-size:clamp(18px,3vw,25px);font-style:italic;color:#94718b;margin:0}
+.intro{font:15px/1.55 Arial,sans-serif;max-width:560px;margin:18px auto 0;color:#785b6c}
+.decor{font-size:30px;letter-spacing:12px;margin:14px 0 0}
+.notice{font:13px/1.5 Arial,sans-serif;color:#876d7c;margin:18px auto 0;max-width:650px}
+.progress{margin:22px auto 16px;max-width:520px;background:#fff9;border-radius:99px;height:9px;overflow:hidden;border:1px solid #ead5df}
+.progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c17b96,#b8a3d1);transition:width .3s}
+.status{font:13px Arial,sans-serif;text-align:center;color:#86677a;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.door{border:1px solid #e8cad7;border-radius:17px;min-height:112px;padding:12px 5px;background:linear-gradient(145deg,#fffaf6,#f6e5ec);box-shadow:0 4px 10px #70445a14;color:#92516f;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:transform .15s,box-shadow .15s}
+.door:nth-child(3n){background:linear-gradient(145deg,#fffaff,#e9e0f2);border-color:#d9cce8}
+.door:not(:disabled):active{transform:scale(.97)}
+.door:disabled{cursor:not-allowed;filter:saturate(.7);opacity:.67}
+.num{font-size:clamp(27px,4vw,38px);line-height:1}
+.symbol{font-size:24px}
+.door-label{font:10px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.lock{font:11px Arial,sans-serif}
+footer{text-align:center;font:12px/1.5 Arial,sans-serif;color:#896e7e;margin:24px 8px}
+.modal{display:none;position:fixed;inset:0;background:#352331a8;z-index:5;padding:16px;overflow:auto;align-items:center;justify-content:center}
+.modal.open{display:flex}
+.card{position:relative;width:min(100%,520px);border-radius:25px;padding:24px 22px 22px;background:linear-gradient(150deg,#fffaf5,#f6e6ed 62%,#eee8f5);border:2px solid #fff;box-shadow:0 20px 70px #23132255;text-align:center;max-height:92vh;overflow:auto}
+.close{position:absolute;right:13px;top:10px;border:0;background:#fff9;border-radius:50%;width:36px;height:36px;font-size:22px;color:#81576d;cursor:pointer}
+.card-kicker{font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9a7087;margin-top:6px}
+.card-emoji{font-size:58px;margin:18px auto 8px}
+.card h2{font-size:clamp(27px,6vw,38px);font-weight:normal;color:#9b5672;margin:8px 0 18px}
+.card h3{font: bold 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9b7890}
+.card p{font:16px/1.55 Arial,sans-serif;color:#60495a}
+.why{border-top:1px solid #e4ccd8;border-bottom:1px solid #e4ccd8;padding:14px 0;margin:16px 0}
+.phrase{font-style:italic;font-size:20px!important;color:#98627e!important}
+.back{border:0;border-radius:99px;padding:12px 20px;background:#a96d88;color:white;font:14px Arial,sans-serif;cursor:pointer;margin-top:8px}
+.small{font:11px Arial,sans-serif;color:#947b8b;margin-top:15px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:13px}.door{min-height:126px}}
+@media(max-width:360px){.grid{gap:7px}.door{min-height:94px}.door-label{font-size:9px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+ <div class="brand">Meno Sin Drama ♡</div>
+ <h1>Diciembre también es para nosotras</h1>
+ <p class="subtitle">31 días para sentirnos mejor</p>
+ <div class="decor">✦ ❀ ✦</div>
+ <p class="intro">Un pequeño regalo cada día para cuidar tu bienestar durante la menopausia. Sin exigencias, sin perfección y sin drama.</p>
+ <p class="notice">Cada ventanita se abre en su fecha, del 1 al 31 de diciembre de 2026. ¡Vuelve cada día para descubrir tu regalo!</p>
+</section>
+<div class="progress"><span id="progressBar"></span></div>
+<div class="status" id="status" aria-live="polite">Preparando tu calendario…</div>
+<section class="grid" id="calendar" aria-label="Calendario de 31 días"></section>
+<footer>Con cariño, Meno Sin Drama · Pequeños hábitos, grandes gestos de autocuidado.<br>Contenido de bienestar general; no sustituye la orientación de profesionales de salud.</footer>
+</main>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
+ <article class="card">
+  <button class="close" id="close" aria-label="Cerrar">×</button>
+  <div class="card-kicker" id="cardDay">DÍA 01 · DICIEMBRE</div>
+  <div class="card-emoji" id="cardEmoji">☕</div>
+  <h2 id="cardTitle"></h2>
+  <h3>Nuestro reto de hoy</h3>
+  <p id="cardTask"></p>
+  <div class="why"><h3>¿Por qué nos regalamos este momento?</h3><p id="cardWhy"></p></div>
+  <p class="phrase" id="cardPhrase"></p>
+  <button class="back" id="back">Volver al calendario</button>
+  <div class="small">Meno Sin Drama ♡</div>
+ </article>
+</div>
+<script>
+const days = [{"day": 1, "title": "Hoy nos toca a nosotras", "task": "Regálate 10 minutos sin teléfono, sin pendientes y sin interrupciones.", "why": "Un pequeño espacio para escucharte y bajar el ritmo.", "phrase": "Tú también mereces estar en tu lista de prioridades.", "emoji": "☕"}, {"day": 2, "title": "Muévete a tu manera", "task": "Sal a caminar durante 15 minutos, a tu ritmo.", "why": "El movimiento regular puede favorecer el ánimo, el sueño y la salud cardiovascular.", "phrase": "No tienes que correr para avanzar.", "emoji": "👟"}, {"day": 3, "title": "Un brindis por tu hidratación", "task": "Ten una botella de agua cerca y recuerda beber durante el día.", "why": "La hidratación ayuda a mantener las funciones normales del organismo.", "phrase": "Pequeños hábitos, grandes aliados.", "emoji": "💧"}, {"day": 4, "title": "Desayuna sin prisas", "task": "Prepara un desayuno nutritivo que incluya proteína y fibra.", "why": "Una alimentación equilibrada ayuda a cubrir tus necesidades nutricionales.", "phrase": "Comenzar el día cuidándote también cuenta.", "emoji": "🥣"}, {"day": 5, "title": "Estira ese cuerpito", "task": "Dedica cinco minutos a estirar suavemente cuello, espalda y piernas.", "why": "La movilidad suave puede ayudar a aliviar la sensación de rigidez.", "phrase": "Tu cuerpo no necesita exigencias, necesita atención.", "emoji": "🧘"}, {"day": 6, "title": "Ríete un poquito", "task": "Busca algo que te haga reír: un video, una película o una conversación.", "why": "La risa y los momentos agradables también forman parte del bienestar emocional.", "phrase": "Hoy el drama se queda fuera.", "emoji": "😊"}, {"day": 7, "title": "Desconecta para descansar", "task": "Apaga las pantallas 30 minutos antes de acostarte.", "why": "Una rutina relajante puede ayudarte a preparar el cuerpo para dormir.", "phrase": "Mañana también habrá cosas que resolver.", "emoji": "🌙"}, {"day": 8, "title": "Dale cariño a tu intestino", "task": "Incluye hoy algún alimento rico en fibra, como avena, frutas o legumbres.", "why": "La fibra contribuye a la salud digestiva.", "phrase": "Cuidarnos también empieza por dentro.", "emoji": "🍓"}, {"day": 9, "title": "¡A bailar!", "task": "Pon tres canciones que te gusten y mueve el cuerpo como quieras.", "why": "Bailar combina movimiento, diversión y música.", "phrase": "No importa cómo bailes, importa cómo lo disfrutes.", "emoji": "🎶"}, {"day": 10, "title": "Respira y baja el ritmo", "task": "Haz cinco minutos de respiración lenta y cómoda, sin forzar.", "why": "Una pausa consciente puede ayudarte a manejar momentos de tensión.", "phrase": "No todo tiene que resolverse hoy.", "emoji": "🌸"}, {"day": 11, "title": "Un ratito de sol y aire", "task": "Pasa unos minutos al aire libre, buscando sombra y protección solar.", "why": "Cambiar de ambiente y disfrutar del exterior puede mejorar el ánimo.", "phrase": "Sal a tomar un poquito de vida.", "emoji": "🌿"}, {"day": 12, "title": "Cena con cariño", "task": "Prepara una cena sencilla y equilibrada, sin complicarte.", "why": "No necesitas dietas extremas para cuidar tu alimentación.", "phrase": "Nutrirte no es castigarte.", "emoji": "🥗"}, {"day": 13, "title": "Fuerza, mujer", "task": "Prueba unos minutos de ejercicios suaves de fuerza adaptados a tu condición.", "why": "El entrenamiento de fuerza ayuda a mantener músculos y huesos.", "phrase": "Todavía tenemos mucha fuerza por descubrir.", "emoji": "💪"}, {"day": 14, "title": "Aprende a decir NO", "task": "Identifica algo que no quieres hacer y permítete poner un límite.", "why": "Los límites también son una forma de autocuidado.", "phrase": "Decir que no a veces es decirte que sí.", "emoji": "🙅‍♀️"}, {"day": 15, "title": "Descansa sin culpa", "task": "Regálate una noche tranquila y acuéstate un poquito antes.", "why": "El descanso es una parte esencial del bienestar.", "phrase": "No tienes que ganarte el derecho a descansar.", "emoji": "🛌"}, {"day": 16, "title": "Tres cosas bonitas", "task": "Escribe tres cosas pequeñas que agradeces hoy.", "why": "Reconocer momentos positivos puede ayudarte a conectar con ellos.", "phrase": "No todo tiene que ser extraordinario para ser bonito.", "emoji": "📔"}, {"day": 17, "title": "Mima tu espalda", "task": "Haz una pausa para cambiar de postura y mover suavemente hombros y espalda.", "why": "Las pausas de movimiento ayudan a evitar pasar demasiado tiempo en una misma posición.", "phrase": "Afloja los hombros, no cargues con todo.", "emoji": "🌷"}, {"day": 18, "title": "Come presente", "task": "Elige una comida y disfrútala sin mirar el teléfono.", "why": "Comer con atención te permite reconocer mejor tus señales de hambre y saciedad.", "phrase": "Disfrutar también es parte de alimentarse.", "emoji": "🍽️"}, {"day": 19, "title": "Tu canción favorita", "task": "Escucha esa canción que siempre te cambia el humor.", "why": "La música puede ser una compañera maravillosa para nuestras emociones.", "phrase": "Que hoy suene algo bonito.", "emoji": "🎧"}, {"day": 20, "title": "Haz algo creativo", "task": "Dibuja, cocina, escribe, pinta o haz algo con tus manos.", "why": "La creatividad ofrece un espacio de expresión y disfrute.", "phrase": "No tienes que ser buena en algo para disfrutarlo.", "emoji": "🎨"}, {"day": 21, "title": "Revisa tu descanso", "task": "Piensa qué está dificultando tu sueño y elige un pequeño cambio para esta noche.", "why": "Identificar patrones puede ayudarte a construir una rutina de sueño más favorable.", "phrase": "Escuchar lo que necesitas también es cuidarte.", "emoji": "🛏️"}, {"day": 22, "title": "Conecta con alguien", "task": "Llama o escribe a alguien con quien te guste conversar.", "why": "Los vínculos sociales son importantes para el bienestar emocional.", "phrase": "No tenemos que poder con todo solas.", "emoji": "💗"}, {"day": 23, "title": "Prepara tu refugio", "task": "Haz que tu habitación sea más cómoda y fresca para dormir.", "why": "Un ambiente agradable puede favorecer el descanso, especialmente si tienes sofocos nocturnos.", "phrase": "Tu descanso merece un lugar especial.", "emoji": "🕯️"}, {"day": 24, "title": "Suelta la perfección", "task": "Elige una cosa que hoy no necesita quedar perfecta y déjala ir.", "why": "Reducir exigencias innecesarias puede ayudarte a vivir las fiestas con menos estrés.", "phrase": "La Navidad no necesita una mujer agotada.", "emoji": "⭐"}, {"day": 25, "title": "Disfruta sin culpa", "task": "Disfruta tu comida favorita y comparte un momento bonito con quienes quieras.", "why": "Una alimentación saludable también deja espacio para el placer y la flexibilidad.", "phrase": "Hoy no hay que compensar nada.", "emoji": "🎁"}, {"day": 26, "title": "Encuentra tu movimiento", "task": "Elige una actividad física que disfrutes: caminar, bailar, nadar o pedalear.", "why": "La constancia es más fácil cuando el movimiento nos gusta.", "phrase": "Muévete por amor a tu cuerpo, no por castigo.", "emoji": "🚲"}, {"day": 27, "title": "Un mimo para ti", "task": "Dedica un ratito a tu cuidado personal: cabello, piel, baño o lo que disfrutes.", "why": "Los momentos de cuidado personal pueden ser una pausa agradable.", "phrase": "También mereces consentirte.", "emoji": "🧴"}, {"day": 28, "title": "Reconoce tus desencadenantes", "task": "Identifica una situación que te genere estrés y piensa qué podría ayudarte.", "why": "Reconocer lo que te afecta es un primer paso para encontrar herramientas.", "phrase": "Conocerte es una forma de cuidarte.", "emoji": "🧠"}, {"day": 29, "title": "Haz algo pendiente por ti", "task": "Dedica 15 minutos a esa actividad que llevas tiempo posponiendo para ti.", "why": "Tus intereses y proyectos también merecen espacio.", "phrase": "No siempre tienes que dejarte para después.", "emoji": "📝"}, {"day": 30, "title": "Una carta para ti", "task": "Escribe qué quieres cuidar más de ti en el próximo año.", "why": "Poner tus intenciones por escrito puede ayudarte a reconocer tus prioridades.", "phrase": "Que el próximo año también te encuentre contigo.", "emoji": "💌"}, {"day": 31, "title": "¡Celebra que llegaste!", "task": "Reconoce tres cosas que hiciste por ti este mes y celébralas.", "why": "Valorar tus pequeños pasos también es parte del camino.", "phrase": "No buscamos ser perfectas. Buscamos no olvidarnos de nosotras.", "emoji": "🎉"}];
+const YEAR = 2026;
+const calendar = document.getElementById('calendar');
+const modal = document.getElementById('modal');
+const today = new Date();
+const localToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+const start = new Date(YEAR, 11, 1);
+const end = new Date(YEAR, 11, 31);
+const dayIndex = localToday < start ? 0 : localToday > end ? 31 : localToday.getDate();
+const unlocked = Math.min(31, dayIndex);
+function openCard(n){
+ const d=days[n-1];
+ document.getElementById('cardDay').textContent=`DÍA ${String(d.day).padStart(2,'0')} · DICIEMBRE`;
+ document.getElementById('cardEmoji').textContent=d.emoji;
+ document.getElementById('cardTitle').textContent=d.title;
+ document.getElementById('cardTask').textContent=d.task;
+ document.getElementById('cardWhy').textContent=d.why;
+ document.getElementById('cardPhrase').textContent=d.phrase;
+ modal.classList.add('open'); document.body.style.overflow='hidden';
+ document.getElementById('close').focus();
+}
+function closeCard(){modal.classList.remove('open');document.body.style.overflow='';}
+days.forEach(d=>{
+ const b=document.createElement('button');
+ b.className='door'; b.type='button';
+ const isOpen=d.day<=unlocked;
+ b.disabled=!isOpen;
+ b.setAttribute('aria-label',isOpen?`Abrir día ${d.day}`:`Día ${d.day}, todavía cerrado`);
+ b.innerHTML=`<span class="num">${d.day}</span><span class="symbol">${isOpen?d.emoji:'🔒'}</span><span class="door-label">${isOpen?'Abrir regalo':'Próximamente'}</span>`;
+ if(isOpen)b.addEventListener('click',()=>openCard(d.day));
+ calendar.appendChild(b);
+});
+document.getElementById('status').textContent = unlocked===0
+ ? '¡Comenzamos el 1 de diciembre! La primera ventanita se abrirá ese día.'
+ : unlocked===31
+ ? '¡Los 31 regalos están disponibles! Gracias por compartir este diciembre con nosotras.'
+ : `Ya puedes descubrir ${unlocked} de 31 regalos. El próximo se abrirá mañana.`;
+document.getElementById('progressBar').style.width=(unlocked/31*100)+'%';
+document.getElementById('close').addEventListener('click',closeCard);
+document.getElementById('back').addEventListener('click',closeCard);
+modal.addEventListener('click',e=>{if(e.target===modal)closeCard();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCard();});
+</script>
+</body>
+</html>
